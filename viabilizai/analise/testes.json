@@ -1,0 +1,13 @@
+{
+  "cenarios_verificados": 81,
+  "larguras_px": [
+    360,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "erros_js": [],
+  "exportacao_txt": "OK",
+  "arquivos_analise": "arquivos locais presentes"
+}

@@ -1,0 +1,35 @@
+{
+  "n": 81,
+  "missing": 0,
+  "duplicates": 0,
+  "frequencies": {
+    "goal": {
+      "study": 27,
+      "job": 27,
+      "move": 27
+    },
+    "budget": {
+      "low": 27,
+      "mid": 27,
+      "high": 27
+    },
+    "location": {
+      "local": 27,
+      "away": 27,
+      "unknown": 27
+    },
+    "support": {
+      "low": 27,
+      "mid": 27,
+      "high": 27
+    }
+  },
+  "financial": 27,
+  "geographic": 27,
+  "support": 54,
+  "recommendations": {
+    "3": 27,
+    "4": 54
+  },
+  "mean_recommendations": 3.6666666666666665
+}
